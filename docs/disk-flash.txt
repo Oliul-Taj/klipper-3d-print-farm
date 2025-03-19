@@ -1,0 +1,7 @@
+diskpart
+list disk
+select disk X  (Replace X with your SD card number)
+clean
+create partition primary
+format fs=fat32 quick
+exit
